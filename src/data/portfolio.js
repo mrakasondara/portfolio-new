@@ -3,10 +3,59 @@ import {
   RiNextjsFill,
   RiSupabaseFill,
 } from "react-icons/ri";
-import { FaReact } from "react-icons/fa";
-import { IoLogoFirebase } from "react-icons/io5";
-import { SiExpress, SiWebpack, SiMongodb, SiShadcnui } from "react-icons/si";
+import { FaLaravel } from "react-icons/fa";
+import {
+  SiMysql,
+  SiMongodb,
+  SiShadcnui,
+  SiAppwrite,
+  SiWasmer,
+} from "react-icons/si";
 export const portfolioItems = [
+  {
+    image: "/portfolio/eventrouz.png",
+    title: "Eventrouz - Booking your event",
+    desc: "Eventrouz is a modern event ticketing platform built to streamline how organizers and attendees manage and book event tickets. It supports flexible single-day and multi-day ticket packages, persistent shopping carts, seamless Midtrans payment processing, instant QR code e-ticket generation, and camera-based on-site check-in verification.",
+    githubUrl: "https://github.com/mrakasondara/eventrouz",
+    deployUrl: "https://eventrouz.netlify.app/",
+    techStack: [
+      {
+        name: "nextjs",
+        component: RiNextjsFill,
+      },
+      {
+        name: "laravel",
+        component: FaLaravel,
+      },
+      {
+        name: "tailwindcss",
+        component: RiTailwindCssFill,
+        className: "text-blue-500",
+      },
+      {
+        name: "shadcn",
+        component: SiShadcnui,
+      },
+      {
+        name: "mysql",
+        component: SiMysql,
+        className: "text-blue-600",
+      },
+      {
+        name: "appwrite",
+        component: SiAppwrite,
+        className: "text-red-600",
+      },
+      {
+        name: "wasmer",
+        component: SiWasmer,
+        className: "text-indigo-600",
+      },
+      {
+        name: "midtrans",
+      },
+    ],
+  },
   {
     image: "/portfolio/padel-point.png",
     title: "Padel Point",
